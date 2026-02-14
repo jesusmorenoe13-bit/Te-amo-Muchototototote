@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Lo que le pedí a Dios</title>
+
+<style>
+body{
+    margin:0;
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    overflow-x:hidden;
+}
+
+.container{
+    max-width:900px;
+    margin:50px auto;
+    padding:40px;
+    background:white;
+    border-radius:25px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.2);
+    animation: fadeIn 2s ease;
+}
+
+h1{
+    text-align:center;
+    color:#ff4b6e;
+    font-size:40px;
+}
+
+h2{
+    color:#d6336c;
+}
+
+.capitulo{
+    margin:50px 0;
+    line-height:1.8;
+    font-size:18px;
+    animation: slideUp 1.5s ease;
+}
+
+@keyframes fadeIn{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+@keyframes slideUp{
+    from{transform:translateY(40px); opacity:0;}
+    to{transform:translateY(0); opacity:1;}
+}
+
+/* CORAZONES */
+.corazon{
+    position: fixed;
+    color: #ff4b6e;
+    animation: flotar 8s linear infinite;
+}
+
+@keyframes flotar{
+    from{
+        transform: translateY(100vh) scale(1);
+        opacity:1;
+    }
+    to{
+        transform: translateY(-10vh) scale(1.5);
+        opacity:0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h1>Lo que le pedí a Dios</h1>
+
+<div class="capitulo">
+<h2>Capítulo 1: Antes de que llegaras</h2>
+<p>
+Hubo noches en las que miraba al cielo preguntándome si realmente existía alguien para mí. 
+No pedía lujos, no pedía perfección, no pedía cuentos de hadas imposibles. 
+Solo pedía una persona real, con errores, con sueños, con miedos… pero con ganas de quedarse.
+</p>
+<p>
+Le pedí a Dios alguien que entendiera que el amor no es solo palabras bonitas, 
+sino decisiones diarias. Alguien que no huyera cuando la vida se pusiera difícil, 
+que no se asustara de mis cicatrices, que no quisiera cambiar mi esencia.
+</p>
+<p>
+Pedí abrazos sinceros, conversaciones largas hasta la madrugada, 
+risas que dolieran de lo intensas, y silencios cómodos donde no hiciera falta decir nada.
+</p>
+</div>
+
+<div class="capitulo">
+<h2>Capítulo 2: Lo que soñé</h2>
+<p>
+Soñé con alguien que me mirara como si el mundo se detuviera un segundo. 
+Que encontrara belleza incluso en mis días grises. 
+Que celebrara mis logros y me levantara cuando fallara.
+</p>
+<p>
+Le pedí a Dios una conexión que no dependiera solo del físico, 
+sino de las almas. Una persona que pudiera ser mi paz y mi aventura al mismo tiempo.
+</p>
+<p>
+Que supiera escuchar, que supiera perdonar, que supiera luchar.
+Que tuviera paciencia cuando yo dudara y firmeza cuando yo tuviera miedo.
+</p>
+<p>
+Pedí complicidad, respeto, admiración mutua. 
+Pedí un amor que no fuera perfecto… pero que fuera verdadero.
+</p>
+</div>
+
+<div class="capitulo">
+<h2>Capítulo 3: Cuando apareciste</h2>
+<p>
+Y entonces llegaste tú.
+Sin anuncios, sin advertencias, sin promesas exageradas.
+Simplemente llegaste.
+</p>
+<p>
+Y sin darme cuenta, empezaste a convertirte en respuesta.
+En calma.
+En sonrisa inesperada.
+En pensamiento constante.
+</p>
+<p>
+Contigo entendí que lo que le pedí a Dios no era una fantasía.
+Era una posibilidad.
+Era una realidad que estaba tomando forma frente a mis ojos.
+</p>
+<p>
+No sé qué nos depare el futuro.
+No sé cuántas pruebas vendrán.
+Pero sé algo con certeza:
+quiero caminarlo contigo.
+</p>
+</div>
+
+<div class="capitulo">
+<h2>Capítulo 4: Lo que quiero construir</h2>
+<p>
+Quiero construir algo que no se rompa con el primer viento fuerte.
+Quiero que lo nuestro sea raíz profunda, no hoja pasajera.
+</p>
+<p>
+Quiero que si algún día dudamos, recordemos por qué empezamos.
+Que si algún día discutimos, aprendamos a escucharnos.
+Que si el mundo se vuelve caótico, encontremos refugio en nosotros.
+</p>
+<p>
+Porque no te quiero solo en los días fáciles.
+Te quiero en los días reales.
+En los imperfectos.
+En los que cuestan.
+En los que enseñan.
+</p>
+<p>
+Si alguna vez me preguntan qué fue lo que le pedí a Dios,
+responderé con tranquilidad:
+Pedí amor sincero…
+y me mandó algo más grande de lo que imaginaba.
+</p>
+</div>
+
+<div class="capitulo">
+<h2>Capítulo Final: Gracias</h2>
+<p>
+Gracias por existir.
+Gracias por aparecer.
+Gracias por quedarte.
+</p>
+<p>
+Tal vez la historia apenas comienza.
+Tal vez todavía estamos escribiendo el primer capítulo de muchos.
+Pero si algo tengo claro,
+es que lo que le pedí a Dios…
+tiene tu nombre.
+</p>
+</div>
+
+</div>
+
+<script>
+function crearCorazon(){
+    const corazon = document.createElement("div");
+    corazon.classList.add("corazon");
+    corazon.innerHTML = "❤";
+    corazon.style.left = Math.random() * 100 + "vw";
+    corazon.style.fontSize = Math.random() * 25 + 15 + "px";
+    document.body.appendChild(corazon);
+
+    setTimeout(()=>{
+        corazon.remove();
+    },8000);
+}
+
+setInterval(crearCorazon, 400);
+</script>
+
+</body>
+</html>
